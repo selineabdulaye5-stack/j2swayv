@@ -1,0 +1,67 @@
+# Discord Bot — Privacy Policy
+
+**Bot:** obsidian city  
+**Data controller/operator:** j2swayv 
+**Effective date:** 12/29/2026
+
+## 1\. Scope
+
+This policy describes how the Bot processes personal information when users interact with it or add it to a Discord server. Discord separately processes information under its [Privacy Policy](https://discord.com/privacy).
+
+## 2\. Information processed
+
+\[KEEP ONLY CATEGORIES ACTUALLY PROCESSED; SPECIFY WHICH ARE STORED AND WHICH ARE ONLY PROCESSED TEMPORARILY.]
+
+* Discord user, server, channel and role IDs.
+* Commands, interactions and configuration settings.
+* Message content or attachments, if required by enabled features.
+* Moderation records, timestamps and technical error logs, if applicable.
+* Other information: \[SPECIFY OR REMOVE].
+
+Information is obtained from Discord interactions, authorized Discord API access, and information users or administrators provide directly.
+
+## 3\. Purposes and legal bases
+
+Information may be processed for \[LIST ACTUAL PURPOSES, SUCH AS COMMAND EXECUTION, SERVER CONFIGURATION, MODERATION AND SECURITY].
+
+Where the GDPR applies, identify the legal basis for each purpose: performance of a contract where necessary, legitimate interests where justified and balanced against individual rights, legal obligations where applicable, or consent where required. \[SPECIFY ACTUAL PURPOSE-TO-BASIS MAPPING AND ANY LEGITIMATE INTERESTS.]
+
+## 4\. Sharing and international transfers
+
+Information may be disclosed to \[LIST ACTUAL HOSTING PROVIDERS, DATABASE SERVICES, EXTERNAL APIS AND OTHER RECIPIENTS], authorized personnel, or authorities where legally required. \[STATE WHETHER DATA IS SOLD, USED FOR ADVERTISING OR OTHERWISE SHARED.]
+
+If personal information is transferred internationally, specify the destination countries and applicable safeguards, such as adequacy decisions or standard contractual clauses, and how to obtain information about those safeguards: \[DETAILS OR NOT APPLICABLE].
+
+## 5\. Retention and deletion
+
+* User and server records: \[RETENTION PERIOD].
+* Logs and moderation records: \[RETENTION PERIOD OR NOT APPLICABLE].
+* Backups: \[RETENTION PERIOD OR NOT APPLICABLE].
+* After server removal or deletion requests: \[ACTUAL DELETION PROCESS AND TIMEFRAME].
+
+Information is retained only as necessary for the stated purposes and applicable legal obligations.
+
+## 6\. Security
+
+The operator uses \[DESCRIBE ACTUAL SECURITY MEASURES] to protect information against unauthorized access, alteration and loss. No system can guarantee absolute security.
+
+## 7\. Your privacy rights
+
+Depending on applicable law, you may have rights to access, correct, erase, restrict or object to processing of your personal information, obtain a portable copy, and withdraw consent without affecting prior lawful processing. You may also lodge a complaint with your competent data protection authority.
+
+To exercise your rights, contact \[PRIVACY CONTACT]. Verification may be necessary. Requests will be handled within applicable statutory deadlines.
+
+## 8\. Children
+
+The Bot is intended for users who meet Discord's applicable minimum age requirements. Where additional protections or parental authorization are legally required, the operator must comply with those requirements.
+
+## 9\. Additional disclosures
+
+Providing certain information may be necessary to use particular features; without it those features may not function. \[SPECIFY REQUIRED INFORMATION AND CONSEQUENCES.]
+
+Automated decision-making or profiling: \[DESCRIBE IF APPLICABLE, INCLUDING SIGNIFICANT EFFECTS AND SAFEGUARDS, OR STATE NONE IF VERIFIED].
+
+## 10\. Changes and contact
+
+Material policy changes will be communicated through \[NOTICE CHANNEL] as appropriate. For privacy questions or requests, contact \[EMAIL OR SUPPORT SERVER].
+
